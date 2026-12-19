@@ -1,25 +1,25 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://getmyb.github.io/</loc>
+    <loc>https://getmyb.app/</loc>
     <lastmod>2026-12-19</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://getmyb.github.io/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://getmyb.github.io/ru/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://getmyb.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getmyb.app/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://getmyb.app/ru/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getmyb.app/"/>
   </url>
   <url>
-    <loc>https://getmyb.github.io/ru/</loc>
+    <loc>https://getmyb.app/ru/</loc>
     <lastmod>2026-12-19</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://getmyb.github.io/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://getmyb.github.io/ru/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://getmyb.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getmyb.app/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://getmyb.app/ru/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getmyb.app/"/>
   </url>
   <url>
-    <loc>https://getmyb.github.io/support.html</loc>
+    <loc>https://getmyb.app/support.html</loc>
     <lastmod>2026-12-19</lastmod>
   </url>
   <url>
-    <loc>https://getmyb.github.io/privacy.html</loc>
+    <loc>https://getmyb.app/privacy.html</loc>
     <lastmod>2026-12-19</lastmod>
   </url>
 </urlset>

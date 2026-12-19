@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://getmyb.github.io/sitemap.xml
+Sitemap: https://getmyb.app/sitemap.xml
